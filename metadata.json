@@ -1,0 +1,6 @@
+{
+  "name": "ElectroMart Nepal",
+  "description": "Advanced electronics marketplace for Nepal offering components, development boards, repair tools, testing instruments, robotics, and devices with NPR checkout and interactive 3D hardware previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
